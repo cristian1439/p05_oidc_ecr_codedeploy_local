@@ -154,3 +154,4 @@ Se activa cuando creas un tag con formato `v1.0.0`, `v2.3.1`, etc. Toma las imá
 7. **Eliminación de recursos**
 
     * [Guía para eliminar todos los recursos creados](./docs/cleanup.md)
+<- : aplicación React + TypeScript servida con nginx como proxy prueba de despliegue automatico mar 01 dic 2026 04:13:34 CST -->
