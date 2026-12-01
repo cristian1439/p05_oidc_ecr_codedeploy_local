@@ -4,7 +4,7 @@ set -euo pipefail
 # Configuración
 AWS_REGION="${AWS_REGION:-us-east-1}"
 ECR_REPO_NAME="taller-devops-monorepo"
-ACCOUNT_ID="157611948522"
+ACCOUNT_ID="954633149733"
 ECR_URI="${ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO_NAME}"
 
 if [ -f "/opt/mi-app/.app-version" ]; then
@@ -31,7 +31,7 @@ if [ -n "${AWS_ACCESS_KEY_ID:-}" ] && [ -n "${AWS_SECRET_ACCESS_KEY:-}" ]; then
     export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY}"
     export AWS_REGION="${AWS_REGION}"
 # Opción 2: Usar archivo de credenciales de AWS CLI
-elif [ -f "${HOME}/.aws/credentials" ]; then
+elif [ -f "${HOME:-/root}/.aws/credentials" ]; then
     echo "✅ Usando credenciales de ~/.aws/credentials"
     export AWS_ACCESS_KEY_ID=$(aws configure get aws_access_key_id)
     export AWS_SECRET_ACCESS_KEY=$(aws configure get aws_secret_access_key)
